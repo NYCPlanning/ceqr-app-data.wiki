@@ -1,7 +1,7 @@
 # DEP CATS Permits
 ## DDL
 ```sql
-CREATE TABLE dep_cats_permits.latest (
+CREATE TABLE dep_cats_permits (
     requestid text,
     applicationid text,
     requesttype text,
