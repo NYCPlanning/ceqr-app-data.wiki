@@ -1,6 +1,6 @@
 # DOT Traffic Cameras
 ## About
-This dataset contains all the NYC DOT traffic cameras, their location and their live camera footage url. You can find raw data (here)[https://www1.nyc.gov/html/dot/html/motorist/atis.shtml]
+This dataset contains all the NYC DOT traffic cameras, their location and their live camera footage url. You can find raw data [here](https://www1.nyc.gov/html/dot/html/motorist/atis.shtml)
 
 ## DDL
 ```sql
