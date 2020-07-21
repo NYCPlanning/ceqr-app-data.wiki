@@ -26,7 +26,7 @@ CREATE TABLE atypical_roadways.latest (
     geom geometry(LineString,4326)
 );
 ```
-## About
+## ETL
 `atypical_roadways` is generated using `dcp_lion.latest` and it is created using the following query: 
 ```sql
 SELECT 
