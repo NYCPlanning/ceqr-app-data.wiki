@@ -18,9 +18,9 @@
   + [NYSDOT AADT](/nysdot_aadt)
   + [NYSDOT Traffic Counts](/nysdot_traffic_counts)
   + [NYSDOT Functional Class](/nysdot_functional_class)
-  + [NYSEDC Air Monitoring Stations](/nysdec_air_monitoring_stations)
-  + [NYSEDC State Facility Permits](/nysdec_state_facility_permits)
-  + [NYSEDC Title-V Facility Permits](/nysdec_title_v_facility_permits)
+  + [NYSDEC Air Monitoring Stations](/nysdec_air_monitoring_stations)
+  + [NYSDEC State Facility Permits](/nysdec_state_facility_permits)
+  + [NYSDEC Title-V Facility Permits](/nysdec_title_v_facility_permits)
 
 + CEQR Traffic
   + [CTPP Census Tract Centroids](/ctpp_censustract_centroids)
